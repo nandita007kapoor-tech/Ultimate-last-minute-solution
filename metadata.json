@@ -1,0 +1,6 @@
+{
+  "name": "The Ultimate Last-Minute Solution",
+  "description": "An elite AI productivity companion that creates micro-step execution plans to beat high-stakes deadlines.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
